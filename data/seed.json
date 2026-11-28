@@ -523,7 +523,7 @@
   }
  ],
  "settings": {
-  "showPrices": false,
+  "showPrices": true,
   "sale": {
    "on": false,
    "pct": 30,
