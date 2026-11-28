@@ -26,7 +26,7 @@ export async function onRequestGet({ env, request, params }) {
 <meta property="og:title" content="${t}"><meta property="og:description" content="${d}">
 <meta property="og:image" content="${esc(abs)}"><meta property="og:url" content="${origin}/p/${id}/">
 <meta name="twitter:card" content="summary_large_image">
-<style>body{font-family:Tahoma,sans-serif;text-align:center;padding:40px 16px;background:#f3f6f7;color:#31424b}img{max-width:280px;border-radius:12px}a{color:#4c636d}</style>
+<style>body{font-family:Tahoma,sans-serif;text-align:center;padding:40px 16px;background:#fbf4e8;color:#11686a}img{max-width:280px;border-radius:12px}a{color:#0e9594}</style>
 <script>location.replace("/#p-${id}")</script></head>
 <body><img src="${esc(abs)}" alt="${t}"><h1>${t}</h1><p>${d}</p><p><a href="/#p-${id}">افتح المنتج بالموقع</a></p></body></html>`;
   return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=120" } });

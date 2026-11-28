@@ -11,9 +11,9 @@
 /* Layout: one work column — sticky top bar with the save action, tabs, then lists; editing happens in a full-screen sheet.
    Colours follow the site: slate blue with a copper accent. */
 :root{
-  --bg:#f3f6f7; --card:#ffffff; --fg:#1f2d33; --muted:#5b707a; --line:#d5e0e4;
-  --ink:#31424b; --accent:#4c636d; --accent-2:#819aa2; --copper:#a9744c;
-  --ok:#1f8f4e; --warn:#b7791f; --bad:#c0392b; --soft:#e6eef1;
+  --bg:#fbf4e8; --card:#ffffff; --fg:#2b1b1b; --muted:#5e4542; --line:#ead2ad;
+  --ink:#11686a; --accent:#0e9594; --accent-2:#562c2c; --copper:#f2542d;
+  --ok:#1f8f4e; --warn:#b7791f; --bad:#c0392b; --soft:#f5e8d2;
   --font:"Cairo",Tahoma,"Segoe UI",sans-serif;
 }
 *{box-sizing:border-box}
@@ -29,7 +29,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px;flex-wrap:wrap}
 .top h1{margin:0;font-size:18px;font-weight:800;flex:1;min-width:0}
 .top h1 small{display:block;font-size:12px;font-weight:400;opacity:.75}
-.top a{color:#e3ecef;font-size:14px}
+.top a{color:#fbf4e8;font-size:14px}
 .savebar{display:flex;align-items:center;gap:10px}
 @media (max-width:640px){.top h1{flex:1 1 100%}.top .wrap{row-gap:6px}.savebar{margin-inline-start:auto}}
 .dirty{font-size:13px;color:#ffd9a8}
@@ -468,7 +468,7 @@ $("#new").addEventListener("click",()=>openEditor(-1));
 addEventListener("keydown",e=>{if(e.key==="Escape"&&ED)closeEditor()});
 
 /* ---------- sections ---------- */
-const SW=[["accent","#4c636d","أزرق رمادي"],["lilac","#819aa2","رمادي فاتح"],["amber","#69594a","نحاسي"],["berry","#31424b","كحلي"]];
+const SW=[["accent","#0e9594","سماوي"],["lilac","#562c2c","بني"],["amber","#f2542d","برتقالي"],["berry","#11686a","فيروزي غامق"]];
 function renderCatList(){
   $("#catList").innerHTML=DATA.cats.map((c,i)=>{
     const n=DATA.products.filter(p=>p.cat===c.id).length;
